@@ -1,0 +1,5 @@
+outs:
+- md5: 4e7a11eae46fc5d5b64520983fc26895
+  size: 204
+  hash: md5
+  path: houses.csv
